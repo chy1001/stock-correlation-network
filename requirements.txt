@@ -1,0 +1,6 @@
+pandas>=2.2
+yfinance>=0.2
+matplotlib>=3.8
+networkx>=3.2
+streamlit>=1.44
+pypdf>=4.0
